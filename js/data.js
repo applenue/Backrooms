@@ -13,7 +13,7 @@ const DATA = {
       exitMethods: ["Noclip inverso en paredes específicas marcadas por humedad", "Encontrar las puertas de madera sin marca documentadas en los registros MEG-07"],
       objects: ["Almond Water (frecuente)", "Ropa abandonada", "Páginas de texto sin coherencia"],
       notes: "Mantente alejado de las zonas oscuras. Si la luz fluorescente deja de parpadear, muévete inmediatamente. El silencio absoluto en el Level 0 es siempre una señal de advertencia. El espacio es teóricamente infinito: no intentes mapear el perímetro.",
-      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/3/3c/ASYNC_Hallway_teaser.png/revision/latest",
+      image: "https://static.wikia.nocookie.net/backrooms/images/0/05/Thebackrooms.jpg/revision/latest",
       sketchfab: "f2c4a5ba14754c9eb09a3daeab0b3c0f",
       featuredEntry: true
     },
@@ -30,7 +30,7 @@ const DATA = {
       exitMethods: ["Montacargas funcionales en pasillo de carga Este", "Noclip a través de puertas de emergencia específicas"],
       objects: ["Almond Water (moderado)", "Herramientas de almacén", "Equipo de seguridad abandonado"],
       notes: "Las luces rojas parpadean antes de la aparición de un Crawler. Si las luces se apagan completamente, permanece inmóvil y en silencio durante al menos tres minutos. Las cajas apiladas no son seguras: el ruido atrae entidades.",
-      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/1/17/ASYNC_Hallway_Location.jpg/revision/latest",
+      image: "https://static.wikia.nocookie.net/backrooms/images/d/dc/Level_1.jpg/revision/latest",
       sketchfab: "429f3c9ea8024f5e9bb78f6649c7bd26",
       featuredEntry: false
     },
@@ -47,7 +47,7 @@ const DATA = {
       exitMethods: ["Válvulas de presión en estado cerrado que generan portales", "Conductos de 60cm de diámetro marcados con pintura azul MEG"],
       objects: ["Almond Water (raro)", "Herramientas mecánicas", "Equipo de protección térmica"],
       notes: "El nivel de hidratación es crítico aquí. Sin Almond Water, la supervivencia máxima documentada es de 8 horas. Los Bursters son impredecibles: si detectas vibración en la tubería, abandona el sector.",
-      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/8/8d/ASYNC_Maintenance_Hallway.jpg/revision/latest",
+      image: "https://static.wikia.nocookie.net/backrooms/images/f/f9/Level2main.png/revision/latest",
       sketchfab: "b5c9fe79d00f41df9b40a8d25d1eb82c",
       featuredEntry: false
     },
@@ -64,7 +64,7 @@ const DATA = {
       exitMethods: ["Extremadamente difícil. Noclip en la cresta de olas específicas. Ningún método confirmado de forma fiable."],
       objects: ["Balsas de emergencia (raras)", "Equipo de buceo deteriorado", "Notas selladas en botellas"],
       notes: "ADVERTENCIA CRÍTICA: No entres al agua. Los registros de supervivientes que han nadado son inexistentes. Mantente sobre cualquier superficie flotante disponible. Si ves algo moverse bajo la superficie, no lo mires directamente.",
-      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/4/48/ASYNC_Pit_Room_teaser.png/revision/latest",
+      image: "https://static.wikia.nocookie.net/backrooms/images/c/cf/Level_7_background.jpg/revision/latest",
       sketchfab: "d9b98eca8d064d0eafcd7f5484bb61ed",
       featuredEntry: false
     },
@@ -81,7 +81,7 @@ const DATA = {
       exitMethods: ["Paneles de control marcados con símbolo MEG (cuadrícula roja)", "Noclip bajo transformadores principales"],
       objects: ["Equipo eléctrico funcional", "Almond Water (moderado)", "Ropa con propiedades conductoras"],
       notes: "El campo electromagnético interfiere con dispositivos electrónicos. Los registros de audio y video se corrompen a los 20 minutos de exposición. Usa equipamiento analógico cuando sea posible.",
-      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/0/09/ASYNC_Server_Room.jpg/revision/latest",
+      image: "https://static.wikia.nocookie.net/backrooms/images/6/64/Level3new.jpeg/revision/latest",
       sketchfab: "74d33201827541368e9ad894341badaf",
       featuredEntry: false
     }
@@ -97,7 +97,7 @@ const DATA = {
       behavior: "Permanecen completamente inmóviles mientras sean observados. Si el explorador deja de mirarlos o la fuente de luz falla, se acercan en silencio. Atacan únicamente cuando la oscuridad es total. Múltiples individuos coordinan su movimiento.",
       evasion: "Mantener fuente de luz constante. Nunca cerrar los ojos. Si detectas dos puntos luminosos, mantén contacto visual hasta alcanzar zona iluminada. No corras: el movimiento rápido parece acelerarlos.",
       levels: ["Level 0 (zonas oscuras)", "Level 1", "Level 6"],
-      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/b/bd/ASYNC_Workers_Blur.jpg/revision/latest",
+      image: "https://static.wikia.nocookie.net/backrooms/images/9/96/Smilerv2.png/revision/latest",
       sketchfab: "ea10d7f4750341f0ada6a12a6530014a"
     },
     {
@@ -109,7 +109,7 @@ const DATA = {
       behavior: "Ignorantes de la presencia humana en la mayoría de circunstancias. Caminan por los espacios sin propósito aparente. Si son confrontados directamente —voz, contacto físico— reaccionan con confusión y posteriormente agresión.",
       evasion: "Evitar el contacto. No hablarles. Rodearlos sin acercarse a menos de 3 metros. Si uno se detiene y 'mira' en tu dirección, detente también.",
       levels: ["Level 0 (dispersos)", "Level 1", "Level 11 (frecuentes)"],
-      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/0/0f/ASYNC_Staff_teaser.jpg/revision/latest",
+      image: "https://static.wikia.nocookie.net/backrooms/images/2/28/Full_Faceling_bubble_head.jpg/revision/latest",
       sketchfab: "040dd810ec1646b98722f7c67c7b947a"
     },
     {
@@ -121,7 +121,7 @@ const DATA = {
       behavior: "Cazadores activos. Detectan movimiento y calor corporal. Su rango auditivo documentado supera el humano en factor 4x. Una vez en persecución, no se detienen hasta alcanzar o perder al objetivo. No actúan en grupos: son solitarios.",
       evasion: "Quietud absoluta. El frío reduce la detección por calor. Si hay suficiente distancia, el cambio de dirección abrupto puede confundirlos temporalmente. Nunca escalar: son más eficientes en superficies verticales.",
       levels: ["Level 1 (muy frecuentes)", "Level 2 (frecuentes)", "Level 5"],
-      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/1/13/ASYNC_Researcher_Glow.jpg/revision/latest",
+      image: "https://static.wikia.nocookie.net/kanepixelsbackrooms/images/b/bd/Ff1-sighting-1.webp/revision/latest",
       sketchfab: "a97d5b2948e44925a0cf96104007548b"
     },
     {
@@ -133,7 +133,7 @@ const DATA = {
       behavior: "Agresivos sin provocación aparente. Se mueven en grupos de 3 a 12 individuos. Cuando detectan a un explorador, todo el grupo converge. El ruido que emiten aumenta de volumen de forma constante hasta el momento del contacto.",
       evasion: "Correr en línea recta: su movimiento en grupo es menos coordinado que el de entidades solitarias. No entrar al Level 974 sin equipo suficiente. El sonido de trompetas es el único aviso.",
       levels: ["Level 974 (hábitat principal)", "Level 0 (avistamientos raros)", "Level 3"],
-      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/6/6a/Anthony.png/revision/latest",
+      image: "https://static.wikia.nocookie.net/backrooms/images/4/43/Partygoers.jpg/revision/latest",
       sketchfab: "c90b90a371584ae4b8b9a29a5944fa6d"
     },
     {
@@ -145,7 +145,7 @@ const DATA = {
       behavior: "Cazadores en manada de 2 a 8 individuos. Usan comunicación sonora inaudible para el oído humano (documentado por equipo de registro infrasónico MEG). Una vez que un Hound te rastrea, comunica tu posición a la manada.",
       evasion: "El Almond Water enmascara el olor humano temporalmente (duración documentada: 40-90 minutos según concentración). Alturas superiores a 4 metros parecen disuadirlos. El agua reduce el rastro olfativo.",
       levels: ["Level 1 (secciones B y C)", "Level 5", "Level 9"],
-      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/a/af/Ancient_Sketch_1.jpg/revision/latest",
+      image: "https://static.wikia.nocookie.net/backrooms/images/8/85/Hound.jpeg/revision/latest",
       sketchfab: "86faebd567194732ade04dd64f44b568"
     }
   ],
@@ -266,17 +266,21 @@ const DATA = {
   ],
 
   gallery: [
-    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/3/3c/ASYNC_Hallway_teaser.png/revision/latest", caption: "Level 0 — Pasillo Principal", credit: "Kane Pixels / ASYNC" },
-    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/1/17/ASYNC_Hallway_Location.jpg/revision/latest", caption: "Level 1 — Zona Industrial", credit: "Kane Pixels / ASYNC" },
-    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/8/8d/ASYNC_Maintenance_Hallway.jpg/revision/latest", caption: "Level 2 — Corredor de Mantenimiento", credit: "Kane Pixels / ASYNC" },
-    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/0/09/ASYNC_Server_Room.jpg/revision/latest", caption: "Level 11 — Sala de Servidores", credit: "Kane Pixels / ASYNC" },
-    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/1/13/ASYNC_Researcher_Glow.jpg/revision/latest", caption: "Investigador — Registro de Campo", credit: "Kane Pixels / ASYNC" },
-    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/0/0f/ASYNC_Staff_teaser.jpg/revision/latest", caption: "Personal ASYNC — Clasificado", credit: "Kane Pixels / ASYNC" },
-    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/4/48/ASYNC_Pit_Room_teaser.png/revision/latest", caption: "Zona Restringida — Sin Designación", credit: "Kane Pixels / ASYNC" },
-    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/b/bd/ASYNC_Workers_Blur.jpg/revision/latest", caption: "Presencias Documentadas — Baja Visibilidad", credit: "Kane Pixels / ASYNC" },
-    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/e/e7/ASYNC_Machines_Picture.jpg/revision/latest", caption: "Maquinaria Desconocida — Sin Clasificar", credit: "Kane Pixels / ASYNC" },
-    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/3/39/ASYNC_Backrooms_Sketch.jpg/revision/latest", caption: "Boceto Arquitectónico — Archivo ASYNC", credit: "Kane Pixels / ASYNC" },
-    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/a/af/Ancient_Sketch_1.jpg/revision/latest", caption: "Registro Antiguo — Origen Desconocido", credit: "Kane Pixels / ASYNC" },
-    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/c/c7/Ancient_Sketch_2.jpg/revision/latest", caption: "Registro Antiguo II — Pre-ASYNC", credit: "Kane Pixels / ASYNC" }
+    { url: "https://static.wikia.nocookie.net/backrooms/images/0/05/Thebackrooms.jpg/revision/latest", caption: "Level 0 — The Lobby (imagen original, 2019)", credit: "Backrooms Wiki / 4chan" },
+    { url: "https://static.wikia.nocookie.net/backrooms/images/4/48/Level_0_alt.png/revision/latest", caption: "Level 0 — Vista Alternativa Documentada", credit: "Backrooms Wiki" },
+    { url: "https://static.wikia.nocookie.net/backrooms/images/d/dc/Level_1.jpg/revision/latest", caption: "Level 1 — Habitable Zone", credit: "Backrooms Wiki" },
+    { url: "https://static.wikia.nocookie.net/backrooms/images/8/86/Level_1_Hallway.jpg/revision/latest", caption: "Level 1 — Pasillo Industrial", credit: "Backrooms Wiki" },
+    { url: "https://static.wikia.nocookie.net/backrooms/images/f/f9/Level2main.png/revision/latest", caption: "Level 2 — Pipe Dreams", credit: "Backrooms Wiki" },
+    { url: "https://static.wikia.nocookie.net/backrooms/images/c/cf/Level_7_background.jpg/revision/latest", caption: "Level 7 — Thalassophobia", credit: "Backrooms Wiki" },
+    { url: "https://static.wikia.nocookie.net/backrooms/images/b/b2/Level7_underwater.png/revision/latest", caption: "Level 7 — Profundidad Desconocida", credit: "Backrooms Wiki" },
+    { url: "https://static.wikia.nocookie.net/backrooms/images/6/64/Level3new.jpeg/revision/latest", caption: "Electrical Station — Pasillo de Alta Tensión", credit: "Backrooms Wiki" },
+    { url: "https://static.wikia.nocookie.net/backrooms/images/9/96/Smilerv2.png/revision/latest", caption: "Smilers — Entidad Clase B", credit: "Backrooms Wiki" },
+    { url: "https://static.wikia.nocookie.net/backrooms/images/2/28/Full_Faceling_bubble_head.jpg/revision/latest", caption: "Faceling — Entidad Clase A", credit: "Backrooms Wiki" },
+    { url: "https://static.wikia.nocookie.net/backrooms/images/4/43/Partygoers.jpg/revision/latest", caption: "The Partygoers — Entidad Clase D", credit: "Backrooms Wiki" },
+    { url: "https://static.wikia.nocookie.net/backrooms/images/8/85/Hound.jpeg/revision/latest", caption: "Hound — Entidad Clase C", credit: "Backrooms Wiki" },
+    { url: "https://static.wikia.nocookie.net/kanepixelsbackrooms/images/b/bd/Ff1-sighting-1.webp/revision/latest", caption: "Crawler — Primer Avistamiento Documentado", credit: "Kane Pixels" },
+    { url: "https://static.wikia.nocookie.net/kanepixelsbackrooms/images/d/df/Br_ff2.jpg/revision/latest", caption: "Found Footage — Archivo FF2", credit: "Kane Pixels" },
+    { url: "https://static.wikia.nocookie.net/backrooms/images/8/8d/Dated_level_0_photograph.png/revision/latest", caption: "Fotografía Datada — Level 0", credit: "Backrooms Wiki" },
+    { url: "https://static.wikia.nocookie.net/backrooms/images/6/6e/Level_1_Rewrite.jpg/revision/latest", caption: "Level 1 — Revisión de Campo MEG", credit: "Backrooms Wiki" }
   ]
 };
