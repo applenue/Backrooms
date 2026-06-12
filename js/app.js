@@ -407,30 +407,6 @@
     initReveal();
   }
 
-  /* --- 3D MODELS PAGE --- */
-  function renderModels() {
-    const grid = document.getElementById('models-grid');
-    grid.innerHTML = DATA.models3d.map(m => `
-      <div class="model-item reveal">
-        <div class="sketchfab-embed">
-          <iframe
-            title="${m.name}"
-            src="https://sketchfab.com/models/${m.uid}/embed?autospin=0.2&autostart=0&ui_theme=dark&dnt=1"
-            allow="autoplay; fullscreen; xr-spatial-tracking"
-            allowfullscreen
-            loading="lazy"
-          ></iframe>
-        </div>
-        <div class="model-info">
-          ${m.entity ? `<span class="card-tag">ENTIDAD</span>` : `<span class="card-tag">ENTORNO</span>`}
-          <h3>${m.name}</h3>
-          <p>${m.desc}</p>
-          <a class="sketchfab-credit" href="https://sketchfab.com/models/${m.uid}" target="_blank" rel="noopener noreferrer">Ver en Sketchfab →</a>
-        </div>
-      </div>`).join('');
-    initReveal();
-  }
-
   /* --- EVENT DELEGATION & NAV SETUP --- */
   document.querySelectorAll('[data-nav]').forEach(el => {
     el.addEventListener('click', () => {
@@ -442,7 +418,6 @@
       else if (target === 'theories') renderTheories();
       else if (target === 'glossary') renderGlossary();
       else if (target === 'gallery') renderGallery();
-      else if (target === 'models') renderModels();
     });
   });
 

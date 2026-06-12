@@ -98,7 +98,7 @@ const DATA = {
       evasion: "Mantener fuente de luz constante. Nunca cerrar los ojos. Si detectas dos puntos luminosos, mantén contacto visual hasta alcanzar zona iluminada. No corras: el movimiento rápido parece acelerarlos.",
       levels: ["Level 0 (zonas oscuras)", "Level 1", "Level 6"],
       image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/b/bd/ASYNC_Workers_Blur.jpg/revision/latest",
-      sketchfab: "e5c6b30995ff442d9852a1dd697aaef1"
+      sketchfab: "ea10d7f4750341f0ada6a12a6530014a"
     },
     {
       id: 2,
@@ -110,7 +110,7 @@ const DATA = {
       evasion: "Evitar el contacto. No hablarles. Rodearlos sin acercarse a menos de 3 metros. Si uno se detiene y 'mira' en tu dirección, detente también.",
       levels: ["Level 0 (dispersos)", "Level 1", "Level 11 (frecuentes)"],
       image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/0/0f/ASYNC_Staff_teaser.jpg/revision/latest",
-      sketchfab: "631c34010001430488114dbb77cf32f2"
+      sketchfab: "040dd810ec1646b98722f7c67c7b947a"
     },
     {
       id: 3,
@@ -122,7 +122,7 @@ const DATA = {
       evasion: "Quietud absoluta. El frío reduce la detección por calor. Si hay suficiente distancia, el cambio de dirección abrupto puede confundirlos temporalmente. Nunca escalar: son más eficientes en superficies verticales.",
       levels: ["Level 1 (muy frecuentes)", "Level 2 (frecuentes)", "Level 5"],
       image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/1/13/ASYNC_Researcher_Glow.jpg/revision/latest",
-      sketchfab: "3a7c1800683b4d1392cf87f55b297e33"
+      sketchfab: "a97d5b2948e44925a0cf96104007548b"
     },
     {
       id: 4,
@@ -134,7 +134,7 @@ const DATA = {
       evasion: "Correr en línea recta: su movimiento en grupo es menos coordinado que el de entidades solitarias. No entrar al Level 974 sin equipo suficiente. El sonido de trompetas es el único aviso.",
       levels: ["Level 974 (hábitat principal)", "Level 0 (avistamientos raros)", "Level 3"],
       image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/6/6a/Anthony.png/revision/latest",
-      sketchfab: "472b932845a447a788712a81305526c6"
+      sketchfab: "c90b90a371584ae4b8b9a29a5944fa6d"
     },
     {
       id: 5,
@@ -146,7 +146,7 @@ const DATA = {
       evasion: "El Almond Water enmascara el olor humano temporalmente (duración documentada: 40-90 minutos según concentración). Alturas superiores a 4 metros parecen disuadirlos. El agua reduce el rastro olfativo.",
       levels: ["Level 1 (secciones B y C)", "Level 5", "Level 9"],
       image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/a/af/Ancient_Sketch_1.jpg/revision/latest",
-      sketchfab: "875b0005014d4b42bf1e9b2ff53ed4c4"
+      sketchfab: "86faebd567194732ade04dd64f44b568"
     }
   ],
 
@@ -278,17 +278,5 @@ const DATA = {
     { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/3/39/ASYNC_Backrooms_Sketch.jpg/revision/latest", caption: "Boceto Arquitectónico — Archivo ASYNC", credit: "Kane Pixels / ASYNC" },
     { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/a/af/Ancient_Sketch_1.jpg/revision/latest", caption: "Registro Antiguo — Origen Desconocido", credit: "Kane Pixels / ASYNC" },
     { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/c/c7/Ancient_Sketch_2.jpg/revision/latest", caption: "Registro Antiguo II — Pre-ASYNC", credit: "Kane Pixels / ASYNC" }
-  ],
-
-  models3d: [
-    { uid: "e5c6b30995ff442d9852a1dd697aaef1", name: "Original Backrooms", desc: "Recreación del Level 0 canónico. Moqueta amarilla, luz fluorescente." },
-    { uid: "f2c4a5ba14754c9eb09a3daeab0b3c0f", name: "Backrooms Level 0", desc: "Modelado detallado de The Lobby con iluminación inmersiva." },
-    { uid: "429f3c9ea8024f5e9bb78f6649c7bd26", name: "Backrooms Another Level", desc: "Nivel alternativo con arquitectura industrial y acabados oscuros." },
-    { uid: "b5c9fe79d00f41df9b40a8d25d1eb82c", name: "Backrooms Long Hall", desc: "Pasillo infinito. Perspectiva forzada, iluminación cenital tenue." },
-    { uid: "472b932845a447a788712a81305526c6", name: "Partygoer", desc: "Modelo 3D de una de las entidades más temidas de los Backrooms.", entity: true },
-    { uid: "631c34010001430488114dbb77cf32f2", name: "A Liminal Space", desc: "Espacio liminal con atmósfera contenida. Piscina vacía, luz suave." },
-    { uid: "2c36079726a84d5db6369c7261d73152", name: "Backrooms Wallpapers", desc: "Entornos atmosféricos del universo Backrooms en alta fidelidad." },
-    { uid: "875b0005014d4b42bf1e9b2ff53ed4c4", name: "Dreamcore Liminal Space", desc: "Variante onírica de espacio liminal. Colores desaturados y silencio." },
-    { uid: "3a7c1800683b4d1392cf87f55b297e33", name: "BackRooms Again", desc: "Versión extendida del universo con detalles de alta resolución." }
   ]
 };
