@@ -109,6 +109,7 @@
       } else {
         grid.innerHTML = levels.map(l => `
           <div class="level-card reveal" data-id="${l.id}" role="button" tabindex="0" aria-label="Ver Level ${l.id}: ${l.name}">
+            ${l.image ? `<div class="card-thumb"><img src="${l.image}" alt="Level ${l.id}" loading="lazy"></div>` : ''}
             <div class="level-number mono">NIVEL ${String(l.id).padStart(3,'0')}</div>
             <h3>${l.name}</h3>
             <div class="class-badge class-${l.class}">CLASE ${l.class} — ${l.classLabel}</div>
@@ -144,6 +145,7 @@
       const threatLetter = e.threatClass.charAt(6);
       return `
         <div class="entity-card reveal" data-id="${e.id}" role="button" tabindex="0" aria-label="Ver entidad ${e.name}">
+          ${e.image ? `<div class="card-thumb"><img src="${e.image}" alt="${e.name}" loading="lazy"></div>` : ''}
           <div class="threat-badge threat-${threatLetter}">${e.threatClass}</div>
           <h3>${e.name}</h3>
           <p>${e.description}</p>
@@ -215,9 +217,10 @@
           <span class="muted">LEVEL ${level.id}</span>
         </div>
 
-        <div class="detail-image-placeholder">
-          <span class="placeholder-label">IMAGEN NO DISPONIBLE — ARCHIVO RESTRINGIDO</span>
-        </div>
+        ${level.image
+          ? `<img class="detail-image" src="${level.image}" alt="Level ${level.id} — ${level.name}" loading="lazy">`
+          : `<div class="detail-image-placeholder"><span class="placeholder-label">IMAGEN NO DISPONIBLE — ARCHIVO RESTRINGIDO</span></div>`
+        }
 
         <div class="detail-body">
           <div class="detail-section">
@@ -264,6 +267,21 @@
               <p>${level.notes}</p>
             </div>
           </div>
+
+          ${level.sketchfab ? `
+          <div class="detail-section">
+            <div class="detail-section-label">MODELO 3D — RECONSTRUCCIÓN DIGITAL</div>
+            <div class="sketchfab-embed">
+              <iframe
+                title="Modelo 3D: ${level.name}"
+                src="https://sketchfab.com/models/${level.sketchfab}/embed?autospin=0&autostart=0&ui_theme=dark&dnt=1"
+                allow="autoplay; fullscreen; xr-spatial-tracking"
+                allowfullscreen
+                loading="lazy"
+              ></iframe>
+              <p class="sketchfab-credit">Fuente: <a href="https://sketchfab.com/models/${level.sketchfab}" target="_blank" rel="noopener noreferrer">Sketchfab</a></p>
+            </div>
+          </div>` : ''}
         </div>
 
         <div class="end-block">
@@ -295,9 +313,10 @@
           <div class="class-badge threat-${threatLetter}" style="border-color:currentColor">${entity.threatClass}</div>
         </div>
 
-        <div class="detail-image-placeholder">
-          <span class="placeholder-label">REPRESENTACIÓN VISUAL — ARCHIVO RESTRINGIDO</span>
-        </div>
+        ${entity.image
+          ? `<img class="detail-image" src="${entity.image}" alt="${entity.name}" loading="lazy">`
+          : `<div class="detail-image-placeholder"><span class="placeholder-label">REPRESENTACIÓN VISUAL — ARCHIVO RESTRINGIDO</span></div>`
+        }
 
         <div class="detail-body">
           <div class="detail-section">
@@ -316,6 +335,21 @@
             <div class="detail-section-label">NIVELES DONDE HA SIDO DOCUMENTADA</div>
             <ul>${entity.levels.map(l => `<li>${l}</li>`).join('')}</ul>
           </div>
+
+          ${entity.sketchfab ? `
+          <div class="detail-section">
+            <div class="detail-section-label">MODELO 3D — RECONSTRUCCIÓN DIGITAL</div>
+            <div class="sketchfab-embed">
+              <iframe
+                title="Modelo 3D: ${entity.name}"
+                src="https://sketchfab.com/models/${entity.sketchfab}/embed?autospin=0.3&autostart=0&ui_theme=dark&dnt=1"
+                allow="autoplay; fullscreen; xr-spatial-tracking"
+                allowfullscreen
+                loading="lazy"
+              ></iframe>
+              <p class="sketchfab-credit">Fuente: <a href="https://sketchfab.com/models/${entity.sketchfab}" target="_blank" rel="noopener noreferrer">Sketchfab</a></p>
+            </div>
+          </div>` : ''}
         </div>
 
         <div class="end-block">
@@ -334,6 +368,69 @@
     }
   }
 
+  /* --- LIGHTBOX --- */
+  function openLightbox(url, caption) {
+    const existing = document.getElementById('lightbox');
+    if (existing) existing.remove();
+    const lb = document.createElement('div');
+    lb.id = 'lightbox';
+    lb.className = 'lightbox-overlay';
+    lb.innerHTML = `
+      <button class="lightbox-close" aria-label="Cerrar">✕ CERRAR</button>
+      <img src="${url}" alt="${caption}">
+      <span class="lightbox-caption">${caption}</span>`;
+    document.body.appendChild(lb);
+    lb.addEventListener('click', () => lb.remove());
+    document.addEventListener('keydown', function esc(e) {
+      if (e.key === 'Escape') { lb.remove(); document.removeEventListener('keydown', esc); }
+    });
+  }
+
+  /* --- GALLERY PAGE --- */
+  function renderGallery() {
+    const grid = document.getElementById('gallery-grid');
+    grid.innerHTML = DATA.gallery.map((img, i) => `
+      <div class="gallery-item reveal" style="transition-delay:${(i % 6) * 60}ms" data-url="${img.url}" data-caption="${img.caption}" role="button" tabindex="0" aria-label="Ampliar: ${img.caption}">
+        <div class="gallery-img-wrap">
+          <img src="${img.url}" alt="${img.caption}" loading="lazy">
+        </div>
+        <div class="gallery-caption">
+          <span>${img.caption}</span>
+          <span class="muted">${img.credit}</span>
+        </div>
+      </div>`).join('');
+
+    grid.querySelectorAll('.gallery-item').forEach(item => {
+      item.addEventListener('click', () => openLightbox(item.dataset.url, item.dataset.caption));
+      item.addEventListener('keydown', e => { if (e.key === 'Enter') openLightbox(item.dataset.url, item.dataset.caption); });
+    });
+    initReveal();
+  }
+
+  /* --- 3D MODELS PAGE --- */
+  function renderModels() {
+    const grid = document.getElementById('models-grid');
+    grid.innerHTML = DATA.models3d.map(m => `
+      <div class="model-item reveal">
+        <div class="sketchfab-embed">
+          <iframe
+            title="${m.name}"
+            src="https://sketchfab.com/models/${m.uid}/embed?autospin=0.2&autostart=0&ui_theme=dark&dnt=1"
+            allow="autoplay; fullscreen; xr-spatial-tracking"
+            allowfullscreen
+            loading="lazy"
+          ></iframe>
+        </div>
+        <div class="model-info">
+          ${m.entity ? `<span class="card-tag">ENTIDAD</span>` : `<span class="card-tag">ENTORNO</span>`}
+          <h3>${m.name}</h3>
+          <p>${m.desc}</p>
+          <a class="sketchfab-credit" href="https://sketchfab.com/models/${m.uid}" target="_blank" rel="noopener noreferrer">Ver en Sketchfab →</a>
+        </div>
+      </div>`).join('');
+    initReveal();
+  }
+
   /* --- EVENT DELEGATION & NAV SETUP --- */
   document.querySelectorAll('[data-nav]').forEach(el => {
     el.addEventListener('click', () => {
@@ -344,6 +441,8 @@
       else if (target === 'objects') renderObjects();
       else if (target === 'theories') renderTheories();
       else if (target === 'glossary') renderGlossary();
+      else if (target === 'gallery') renderGallery();
+      else if (target === 'models') renderModels();
     });
   });
 

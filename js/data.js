@@ -13,7 +13,8 @@ const DATA = {
       exitMethods: ["Noclip inverso en paredes específicas marcadas por humedad", "Encontrar las puertas de madera sin marca documentadas en los registros MEG-07"],
       objects: ["Almond Water (frecuente)", "Ropa abandonada", "Páginas de texto sin coherencia"],
       notes: "Mantente alejado de las zonas oscuras. Si la luz fluorescente deja de parpadear, muévete inmediatamente. El silencio absoluto en el Level 0 es siempre una señal de advertencia. El espacio es teóricamente infinito: no intentes mapear el perímetro.",
-      image: null,
+      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/3/3c/ASYNC_Hallway_teaser.png/revision/latest",
+      sketchfab: "f2c4a5ba14754c9eb09a3daeab0b3c0f",
       featuredEntry: true
     },
     {
@@ -29,7 +30,8 @@ const DATA = {
       exitMethods: ["Montacargas funcionales en pasillo de carga Este", "Noclip a través de puertas de emergencia específicas"],
       objects: ["Almond Water (moderado)", "Herramientas de almacén", "Equipo de seguridad abandonado"],
       notes: "Las luces rojas parpadean antes de la aparición de un Crawler. Si las luces se apagan completamente, permanece inmóvil y en silencio durante al menos tres minutos. Las cajas apiladas no son seguras: el ruido atrae entidades.",
-      image: null,
+      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/1/17/ASYNC_Hallway_Location.jpg/revision/latest",
+      sketchfab: "429f3c9ea8024f5e9bb78f6649c7bd26",
       featuredEntry: false
     },
     {
@@ -45,7 +47,8 @@ const DATA = {
       exitMethods: ["Válvulas de presión en estado cerrado que generan portales", "Conductos de 60cm de diámetro marcados con pintura azul MEG"],
       objects: ["Almond Water (raro)", "Herramientas mecánicas", "Equipo de protección térmica"],
       notes: "El nivel de hidratación es crítico aquí. Sin Almond Water, la supervivencia máxima documentada es de 8 horas. Los Bursters son impredecibles: si detectas vibración en la tubería, abandona el sector.",
-      image: null,
+      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/8/8d/ASYNC_Maintenance_Hallway.jpg/revision/latest",
+      sketchfab: "b5c9fe79d00f41df9b40a8d25d1eb82c",
       featuredEntry: false
     },
     {
@@ -61,7 +64,8 @@ const DATA = {
       exitMethods: ["Extremadamente difícil. Noclip en la cresta de olas específicas. Ningún método confirmado de forma fiable."],
       objects: ["Balsas de emergencia (raras)", "Equipo de buceo deteriorado", "Notas selladas en botellas"],
       notes: "ADVERTENCIA CRÍTICA: No entres al agua. Los registros de supervivientes que han nadado son inexistentes. Mantente sobre cualquier superficie flotante disponible. Si ves algo moverse bajo la superficie, no lo mires directamente.",
-      image: null,
+      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/4/48/ASYNC_Pit_Room_teaser.png/revision/latest",
+      sketchfab: "d9b98eca8d064d0eafcd7f5484bb61ed",
       featuredEntry: false
     },
     {
@@ -77,7 +81,8 @@ const DATA = {
       exitMethods: ["Paneles de control marcados con símbolo MEG (cuadrícula roja)", "Noclip bajo transformadores principales"],
       objects: ["Equipo eléctrico funcional", "Almond Water (moderado)", "Ropa con propiedades conductoras"],
       notes: "El campo electromagnético interfiere con dispositivos electrónicos. Los registros de audio y video se corrompen a los 20 minutos de exposición. Usa equipamiento analógico cuando sea posible.",
-      image: null,
+      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/0/09/ASYNC_Server_Room.jpg/revision/latest",
+      sketchfab: "74d33201827541368e9ad894341badaf",
       featuredEntry: false
     }
   ],
@@ -92,7 +97,8 @@ const DATA = {
       behavior: "Permanecen completamente inmóviles mientras sean observados. Si el explorador deja de mirarlos o la fuente de luz falla, se acercan en silencio. Atacan únicamente cuando la oscuridad es total. Múltiples individuos coordinan su movimiento.",
       evasion: "Mantener fuente de luz constante. Nunca cerrar los ojos. Si detectas dos puntos luminosos, mantén contacto visual hasta alcanzar zona iluminada. No corras: el movimiento rápido parece acelerarlos.",
       levels: ["Level 0 (zonas oscuras)", "Level 1", "Level 6"],
-      image: null
+      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/b/bd/ASYNC_Workers_Blur.jpg/revision/latest",
+      sketchfab: "e5c6b30995ff442d9852a1dd697aaef1"
     },
     {
       id: 2,
@@ -103,7 +109,8 @@ const DATA = {
       behavior: "Ignorantes de la presencia humana en la mayoría de circunstancias. Caminan por los espacios sin propósito aparente. Si son confrontados directamente —voz, contacto físico— reaccionan con confusión y posteriormente agresión.",
       evasion: "Evitar el contacto. No hablarles. Rodearlos sin acercarse a menos de 3 metros. Si uno se detiene y 'mira' en tu dirección, detente también.",
       levels: ["Level 0 (dispersos)", "Level 1", "Level 11 (frecuentes)"],
-      image: null
+      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/0/0f/ASYNC_Staff_teaser.jpg/revision/latest",
+      sketchfab: "631c34010001430488114dbb77cf32f2"
     },
     {
       id: 3,
@@ -114,7 +121,8 @@ const DATA = {
       behavior: "Cazadores activos. Detectan movimiento y calor corporal. Su rango auditivo documentado supera el humano en factor 4x. Una vez en persecución, no se detienen hasta alcanzar o perder al objetivo. No actúan en grupos: son solitarios.",
       evasion: "Quietud absoluta. El frío reduce la detección por calor. Si hay suficiente distancia, el cambio de dirección abrupto puede confundirlos temporalmente. Nunca escalar: son más eficientes en superficies verticales.",
       levels: ["Level 1 (muy frecuentes)", "Level 2 (frecuentes)", "Level 5"],
-      image: null
+      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/1/13/ASYNC_Researcher_Glow.jpg/revision/latest",
+      sketchfab: "3a7c1800683b4d1392cf87f55b297e33"
     },
     {
       id: 4,
@@ -125,7 +133,8 @@ const DATA = {
       behavior: "Agresivos sin provocación aparente. Se mueven en grupos de 3 a 12 individuos. Cuando detectan a un explorador, todo el grupo converge. El ruido que emiten aumenta de volumen de forma constante hasta el momento del contacto.",
       evasion: "Correr en línea recta: su movimiento en grupo es menos coordinado que el de entidades solitarias. No entrar al Level 974 sin equipo suficiente. El sonido de trompetas es el único aviso.",
       levels: ["Level 974 (hábitat principal)", "Level 0 (avistamientos raros)", "Level 3"],
-      image: null
+      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/6/6a/Anthony.png/revision/latest",
+      sketchfab: "472b932845a447a788712a81305526c6"
     },
     {
       id: 5,
@@ -136,7 +145,8 @@ const DATA = {
       behavior: "Cazadores en manada de 2 a 8 individuos. Usan comunicación sonora inaudible para el oído humano (documentado por equipo de registro infrasónico MEG). Una vez que un Hound te rastrea, comunica tu posición a la manada.",
       evasion: "El Almond Water enmascara el olor humano temporalmente (duración documentada: 40-90 minutos según concentración). Alturas superiores a 4 metros parecen disuadirlos. El agua reduce el rastro olfativo.",
       levels: ["Level 1 (secciones B y C)", "Level 5", "Level 9"],
-      image: null
+      image: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/a/af/Ancient_Sketch_1.jpg/revision/latest",
+      sketchfab: "875b0005014d4b42bf1e9b2ff53ed4c4"
     }
   ],
 
@@ -253,5 +263,32 @@ const DATA = {
     { term: "Espacio liminal", definition: "Espacio de tránsito vacío de su propósito original: pasillos, salas de espera, aparcamientos nocturnos. La estética liminal es el núcleo visual de los Backrooms y uno de los fenómenos estéticos de internet más reconocidos de la década de 2020." },
     { term: "Entidad", definition: "Seres no humanos que habitan los Backrooms. No todos son hostiles, pero ninguno ha demostrado tener intenciones benevolentes confirmadas. Su origen, naturaleza y relación con el espacio de los Backrooms es uno de los principales objetos de teorización dentro del lore." },
     { term: "Archivos MEG", definition: "Base de datos de documentación interna del Major Exploratory Group. Incluye registros de niveles, protocolos de entidades y datos de campo de exploradores. Los Archivos Gamma (nivel de clasificación máximo) no son de acceso público." }
+  ],
+
+  gallery: [
+    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/3/3c/ASYNC_Hallway_teaser.png/revision/latest", caption: "Level 0 — Pasillo Principal", credit: "Kane Pixels / ASYNC" },
+    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/1/17/ASYNC_Hallway_Location.jpg/revision/latest", caption: "Level 1 — Zona Industrial", credit: "Kane Pixels / ASYNC" },
+    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/8/8d/ASYNC_Maintenance_Hallway.jpg/revision/latest", caption: "Level 2 — Corredor de Mantenimiento", credit: "Kane Pixels / ASYNC" },
+    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/0/09/ASYNC_Server_Room.jpg/revision/latest", caption: "Level 11 — Sala de Servidores", credit: "Kane Pixels / ASYNC" },
+    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/1/13/ASYNC_Researcher_Glow.jpg/revision/latest", caption: "Investigador — Registro de Campo", credit: "Kane Pixels / ASYNC" },
+    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/0/0f/ASYNC_Staff_teaser.jpg/revision/latest", caption: "Personal ASYNC — Clasificado", credit: "Kane Pixels / ASYNC" },
+    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/4/48/ASYNC_Pit_Room_teaser.png/revision/latest", caption: "Zona Restringida — Sin Designación", credit: "Kane Pixels / ASYNC" },
+    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/b/bd/ASYNC_Workers_Blur.jpg/revision/latest", caption: "Presencias Documentadas — Baja Visibilidad", credit: "Kane Pixels / ASYNC" },
+    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/e/e7/ASYNC_Machines_Picture.jpg/revision/latest", caption: "Maquinaria Desconocida — Sin Clasificar", credit: "Kane Pixels / ASYNC" },
+    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/3/39/ASYNC_Backrooms_Sketch.jpg/revision/latest", caption: "Boceto Arquitectónico — Archivo ASYNC", credit: "Kane Pixels / ASYNC" },
+    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/a/af/Ancient_Sketch_1.jpg/revision/latest", caption: "Registro Antiguo — Origen Desconocido", credit: "Kane Pixels / ASYNC" },
+    { url: "https://static.wikia.nocookie.net/kane-pixels-backrooms/images/c/c7/Ancient_Sketch_2.jpg/revision/latest", caption: "Registro Antiguo II — Pre-ASYNC", credit: "Kane Pixels / ASYNC" }
+  ],
+
+  models3d: [
+    { uid: "e5c6b30995ff442d9852a1dd697aaef1", name: "Original Backrooms", desc: "Recreación del Level 0 canónico. Moqueta amarilla, luz fluorescente." },
+    { uid: "f2c4a5ba14754c9eb09a3daeab0b3c0f", name: "Backrooms Level 0", desc: "Modelado detallado de The Lobby con iluminación inmersiva." },
+    { uid: "429f3c9ea8024f5e9bb78f6649c7bd26", name: "Backrooms Another Level", desc: "Nivel alternativo con arquitectura industrial y acabados oscuros." },
+    { uid: "b5c9fe79d00f41df9b40a8d25d1eb82c", name: "Backrooms Long Hall", desc: "Pasillo infinito. Perspectiva forzada, iluminación cenital tenue." },
+    { uid: "472b932845a447a788712a81305526c6", name: "Partygoer", desc: "Modelo 3D de una de las entidades más temidas de los Backrooms.", entity: true },
+    { uid: "631c34010001430488114dbb77cf32f2", name: "A Liminal Space", desc: "Espacio liminal con atmósfera contenida. Piscina vacía, luz suave." },
+    { uid: "2c36079726a84d5db6369c7261d73152", name: "Backrooms Wallpapers", desc: "Entornos atmosféricos del universo Backrooms en alta fidelidad." },
+    { uid: "875b0005014d4b42bf1e9b2ff53ed4c4", name: "Dreamcore Liminal Space", desc: "Variante onírica de espacio liminal. Colores desaturados y silencio." },
+    { uid: "3a7c1800683b4d1392cf87f55b297e33", name: "BackRooms Again", desc: "Versión extendida del universo con detalles de alta resolución." }
   ]
 };
