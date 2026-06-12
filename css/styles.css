@@ -30,6 +30,71 @@ body {
   overflow-x: hidden;
 }
 
+/* --- ATMOSPHERIC BODY BACKGROUND --- */
+/* Fixed, very faint liminal texture behind everything */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(ellipse 120% 80% at 50% 0%, rgba(201,168,76,0.06) 0%, transparent 55%),
+    radial-gradient(ellipse 90% 70% at 80% 100%, rgba(201,168,76,0.04) 0%, transparent 60%),
+    linear-gradient(180deg, #0d0d0d 0%, #0a0a06 50%, #0d0d0d 100%);
+  pointer-events: none;
+}
+
+/* Procedural office-grid haze that drifts slowly */
+body::after {
+  content: '';
+  position: fixed;
+  inset: -10%;
+  z-index: -1;
+  background:
+    repeating-linear-gradient(90deg, transparent, transparent 90px, rgba(201,168,76,0.018) 90px, rgba(201,168,76,0.018) 91px),
+    repeating-linear-gradient(0deg, transparent, transparent 90px, rgba(201,168,76,0.018) 90px, rgba(201,168,76,0.018) 91px);
+  pointer-events: none;
+  animation: bg-drift 60s linear infinite;
+}
+
+@keyframes bg-drift {
+  0%   { transform: translate(0, 0); }
+  100% { transform: translate(91px, 91px); }
+}
+
+/* --- GLOBAL OVERLAYS (grain + scanlines) --- */
+#grain-overlay,
+#scanline-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 800;
+}
+
+#scanline-overlay {
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0,0,0,0.10) 0px,
+    rgba(0,0,0,0.10) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  opacity: 0.45;
+  mix-blend-mode: multiply;
+}
+
+#grain-overlay {
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: grain-shift 0.6s steps(2) infinite;
+}
+
+@keyframes grain-shift {
+  0%   { transform: translate(0, 0); }
+  50%  { transform: translate(-4%, 3%); }
+  100% { transform: translate(3%, -2%); }
+}
+
 /* Scrollbar */
 ::-webkit-scrollbar { width: 6px; }
 ::-webkit-scrollbar-track { background: var(--bg); }
@@ -322,7 +387,7 @@ body {
 /* Hero section */
 .home-hero {
   position: relative;
-  min-height: 70vh;
+  min-height: 88vh;
   display: flex;
   align-items: flex-end;
   padding: clamp(3rem, 8vw, 6rem) clamp(1rem, 4vw, 3rem);
@@ -332,18 +397,55 @@ body {
 .home-hero-bg {
   position: absolute;
   inset: 0;
-  background:
-    radial-gradient(ellipse 80% 60% at 50% 80%, rgba(201,168,76,0.07) 0%, transparent 70%),
-    repeating-linear-gradient(90deg, transparent, transparent 80px, rgba(201,168,76,0.02) 80px, rgba(201,168,76,0.02) 81px),
-    repeating-linear-gradient(0deg, transparent, transparent 80px, rgba(201,168,76,0.02) 80px, rgba(201,168,76,0.02) 81px),
-    linear-gradient(to bottom, var(--bg) 0%, #0f0e08 100%);
-  animation: flicker 6s infinite;
+  background-image:
+    linear-gradient(to bottom, rgba(13,13,13,0.55) 0%, rgba(13,13,13,0.75) 55%, var(--bg) 100%),
+    radial-gradient(ellipse 80% 60% at 50% 40%, rgba(201,168,76,0.10) 0%, transparent 70%),
+    url("https://static.wikia.nocookie.net/backrooms/images/0/05/Thebackrooms.jpg/revision/latest");
+  background-size: cover, cover, cover;
+  background-position: center, center, center 30%;
+  background-repeat: no-repeat;
+  filter: brightness(0.85) saturate(0.7) contrast(1.05);
+  animation: hero-zoom 24s ease-in-out infinite alternate, flicker 7s infinite;
+  will-change: transform;
+}
+
+/* scanline veneer locked to the hero */
+.home-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,0,0,0.12) 2px, rgba(0,0,0,0.12) 3px);
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes hero-zoom {
+  0%   { transform: scale(1) translateY(0); }
+  100% { transform: scale(1.08) translateY(-1.5%); }
+}
+
+/* Pointer-reactive glow that follows the cursor across the hero */
+.home-hero {
+  --mx: 50%;
+  --my: 50%;
+}
+
+.home-hero > .pointer-glow,
+.home-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(circle 320px at var(--mx) var(--my), rgba(201,168,76,0.10) 0%, transparent 60%);
+  transition: background 0.1s linear;
 }
 
 .home-hero-content {
   position: relative;
   z-index: 2;
   max-width: 900px;
+  transition: opacity 0.1s linear;
 }
 
 .hero-overline {
@@ -515,9 +617,23 @@ body {
 
 /* --- LEVELS SECTION --- */
 .levels-header {
+  position: relative;
   padding: clamp(3rem, 6vw, 5rem) clamp(1rem, 4vw, 3rem) 2rem;
   border-bottom: 1px solid rgba(201,168,76,0.15);
+  overflow: hidden;
 }
+
+.levels-header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(to bottom, rgba(13,13,13,0.82) 0%, rgba(13,13,13,0.92) 70%, var(--bg) 100%),
+    radial-gradient(ellipse 70% 100% at 85% 0%, rgba(201,168,76,0.10) 0%, transparent 60%);
+}
+
+.levels-header > * { position: relative; z-index: 1; }
 
 .search-filter-bar {
   display: flex;
@@ -570,14 +686,32 @@ body {
   padding: 1.5rem;
   cursor: pointer;
   border-left: 3px solid transparent;
-  transition: border-color 0.2s, background 0.2s;
+  transition: border-color 0.2s, background 0.2s, transform 0.25s ease, box-shadow 0.25s ease;
   position: relative;
+  overflow: hidden;
+}
+
+.level-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -60%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(201,168,76,0.08), transparent);
+  transform: skewX(-18deg);
+  transition: left 0.6s ease;
+  pointer-events: none;
 }
 
 .level-card:hover {
   background: var(--surface);
   border-left-color: var(--amber);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px -12px rgba(0,0,0,0.8), -3px 0 18px -8px rgba(201,168,76,0.4);
 }
+
+.level-card:hover::before { left: 120%; }
 
 .level-number {
   font-family: var(--font-mono);
@@ -801,10 +935,15 @@ body {
   border-left: 3px solid var(--amber);
   padding: 1.5rem;
   cursor: pointer;
-  transition: background 0.2s, border-left-color 0.2s;
+  transition: background 0.2s, border-left-color 0.2s, transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.entity-card:hover { background: #252525; border-left-color: #e0bc5e; }
+.entity-card:hover {
+  background: #252525;
+  border-left-color: #e0bc5e;
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px -12px rgba(0,0,0,0.8), -3px 0 18px -8px rgba(201,168,76,0.4);
+}
 
 .threat-badge {
   font-family: var(--font-mono);
@@ -1263,4 +1402,7 @@ footer {
     transition-duration: 0.01ms !important;
   }
   .reveal { opacity: 1; transform: none; }
+  #grain-overlay { display: none; }
+  body::after { animation: none; }
+  .home-hero-bg { animation: none; transform: none; }
 }

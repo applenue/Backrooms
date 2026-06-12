@@ -444,7 +444,47 @@
     });
   }
 
+  /* --- INTERACTIVE DEPTH (parallax + pointer glow) --- */
+  function initInteractiveDepth() {
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) return;
+
+    var heroBg = document.querySelector('.home-hero-bg');
+    var heroContent = document.querySelector('.home-hero-content');
+
+    /* Scroll parallax on the hero */
+    var ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(function () {
+        var y = window.scrollY || window.pageYOffset;
+        if (y < window.innerHeight) {
+          if (heroBg) heroBg.style.backgroundPositionY = (30 + y * 0.04) + '%';
+          if (heroContent) {
+            heroContent.style.transform = 'translateY(' + (y * 0.18) + 'px)';
+            heroContent.style.opacity = String(Math.max(0, 1 - y / (window.innerHeight * 0.85)));
+          }
+        }
+        ticking = false;
+      });
+    }, { passive: true });
+
+    /* Pointer-reactive amber glow on the hero */
+    var hero = document.querySelector('.home-hero');
+    if (hero) {
+      hero.addEventListener('pointermove', function (e) {
+        var r = hero.getBoundingClientRect();
+        var px = ((e.clientX - r.left) / r.width) * 100;
+        var py = ((e.clientY - r.top) / r.height) * 100;
+        hero.style.setProperty('--mx', px + '%');
+        hero.style.setProperty('--my', py + '%');
+      });
+    }
+  }
+
   /* --- INIT --- */
   navigateTo('home');
+  initInteractiveDepth();
 
 })();
