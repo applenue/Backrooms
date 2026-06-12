@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Backrooms Blog — Documentación No Oficial</title>
+  <meta name="description" content="Archivo editorial del universo Backrooms. Niveles, entidades, objetos y teorías documentados por exploradores.">
+  <meta name="theme-color" content="#0D0D0D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ===================== ENTRY SCREEN ===================== -->
+<div id="entry-screen" role="dialog" aria-label="Pantalla de entrada a The Backrooms Blog">
+  <div class="entry-bg"></div>
+  <div class="entry-corridor"></div>
+  <div class="entry-lines"></div>
+
+  <div class="entry-content">
+    <div class="entry-label">Nivel 0 — Coordenadas desconocidas</div>
+    <h1 class="entry-title">
+      THE<br>
+      <span>BACK</span>
+      ROOMS
+    </h1>
+    <p class="entry-warning">
+      Si estás leyendo esto, has hecho noclip.<br>
+      No hay vuelta atrás. Solo hay hacia adelante.<br>
+      — Archivos MEG / Registro 001
+    </p>
+    <button class="entry-cta" id="entry-cta" aria-label="Entrar al blog">ENTRAR</button>
+  </div>
+
+  <div class="entry-footer mono">MEG — MAJOR EXPLORATORY GROUP — ARCHIVO NO OFICIAL</div>
+</div>
+
+<!-- ===================== MAIN APP ===================== -->
+<div id="app">
+
+  <!-- NAV -->
+  <nav id="nav" aria-label="Navegación principal">
+    <div class="nav-logo" id="nav-logo" role="button" tabindex="0" aria-label="Ir al inicio">
+      THE <span>BACK</span>ROOMS
+    </div>
+
+    <ul class="nav-links" role="list">
+      <li><button data-nav="home" class="active">Inicio</button></li>
+      <li><button data-nav="levels">Niveles</button></li>
+      <li><button data-nav="entities">Entidades</button></li>
+      <li><button data-nav="objects">Objetos</button></li>
+      <li><button data-nav="theories">Teorías</button></li>
+      <li><button data-nav="glossary">Glosario</button></li>
+    </ul>
+
+    <button class="nav-hamburger" id="nav-hamburger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div id="nav-mobile-menu" class="nav-mobile-menu" role="navigation" aria-label="Menú móvil">
+    <button data-nav="home">Inicio</button>
+    <button data-nav="levels">Niveles</button>
+    <button data-nav="entities">Entidades</button>
+    <button data-nav="objects">Objetos</button>
+    <button data-nav="theories">Teorías</button>
+    <button data-nav="glossary">Glosario</button>
+  </div>
+
+  <!-- ===================== HOME PAGE ===================== -->
+  <div id="home" class="page" role="main">
+
+    <!-- HERO -->
+    <section class="home-hero" aria-labelledby="hero-heading">
+      <div class="home-hero-bg" aria-hidden="true"></div>
+      <div class="home-hero-content">
+        <div class="hero-overline">ARCHIVO ABIERTO — MEG / DIVISIÓN EDITORIAL</div>
+        <h1 class="hero-title" id="hero-heading">
+          BIENVENIDO<br>A LOS <span class="highlight">BACKROOMS</span>
+        </h1>
+        <p class="hero-desc">
+          Documentación no oficial del universo liminal más extenso del horror colaborativo.<br>
+          Niveles. Entidades. Objetos. Teorías.<br>
+          Todo lo que los exploradores han sobrevivido para contarlo.
+        </p>
+      </div>
+    </section>
+    <div class="home-divider"></div>
+
+    <!-- ORIGEN DEL UNIVERSO -->
+    <section class="section-container reveal" aria-labelledby="origen-heading">
+      <div class="section-label">Registro 001 — Origen</div>
+      <h2 class="section-title" id="origen-heading">EL ORIGEN<br>DEL UNIVERSO</h2>
+      <div class="editorial-text">
+        <p>
+          El 12 de mayo de 2019, un usuario anónimo publicó una imagen en el tablón /x/ de 4chan. Era una fotografía: moqueta de color amarillo mostaza, papel pintado descolorido, luz fluorescente. Sin contexto, sin explicación. El texto adjunto era mínimo: "Si no prestas atención y haces noclip de la realidad en los lugares equivocados, llegas aquí: Los Backrooms, donde hay aproximadamente 600 millones de metros cuadrados de espacio generado al azar. El olor de la moqueta húmeda, el sonido constante de las luces fluorescentes a 50hz, y la sensación aguda de que no estás solo son lo único que te espera, con suerte."
+        </p>
+        <p>
+          En términos técnicos, eso es todo lo que existe del canon original. Una imagen. Dos frases. Pero en internet, ese tipo de vacío no dura.
+        </p>
+        <p>
+          Durante los meses siguientes, el hilo de 4chan se convirtió en una colaboración no coordinada de cientos de autores. Cada uno añadía su propio fragmento: un nuevo nivel, una nueva entidad, un objeto encontrado en un pasillo que no debería existir. El lore creció de forma orgánica, sin editor central, sin canon oficial forzado. La democratización del horror.
+        </p>
+        <p>
+          En 2022, el creador Kane Pixels publicó su primer corto de found footage basado en el universo. El video alcanzó decenas de millones de visualizaciones en semanas. De repente, los Backrooms dejaron de ser un nicho de internet y se convirtieron en un fenómeno cultural con seguidores en todo el mundo. La estética liminal —esos espacios vacíos que deberían estar llenos de gente— encontró su metáfora perfecta.
+        </p>
+        <p>
+          Hoy, el universo Backrooms incluye miles de niveles documentados por comunidades en wikis colaborativas, canales de YouTube, podcasts, juegos independientes y literatura de horror. No tiene un autor. No tiene propietario. Es de todos y de nadie, lo que lo hace, paradójicamente, mucho más amenazante.
+        </p>
+      </div>
+    </section>
+
+    <div class="home-divider"></div>
+
+    <!-- INTRODUCCIÓN AL UNIVERSO -->
+    <section class="section-container wide reveal" aria-labelledby="intro-heading">
+      <div class="section-label">Registro 002 — Conceptos fundamentales</div>
+      <h2 class="section-title" id="intro-heading">INTRODUCCIÓN<br>AL UNIVERSO</h2>
+      <div class="concepts-grid" role="list">
+        <div class="concept-item" role="listitem">
+          <h3>Noclip</h3>
+          <p>El acto de atravesar materia sólida y transitar hacia los Backrooms. Puede ocurrir por accidente en espacios específicos o mediante técnicas documentadas por exploradores avanzados. El término proviene del modo de videojuego que desactiva colisiones físicas.</p>
+        </div>
+        <div class="concept-item" role="listitem">
+          <h3>Los Niveles</h3>
+          <p>Los Backrooms están organizados en niveles numerados: entornos distintos con sus propias reglas físicas, entidades, objetos y métodos de salida. Actualmente hay miles documentados, desde el Level 0 hasta niveles con numeración negativa.</p>
+        </div>
+        <div class="concept-item" role="listitem">
+          <h3>Las Entidades</h3>
+          <p>Seres no humanos que habitan los Backrooms. Clasificados de Clase A (bajo peligro) a Clase D (peligro extremo). Su origen es desconocido. Algunos son hostiles por naturaleza; otros solo lo son bajo condiciones específicas.</p>
+        </div>
+        <div class="concept-item" role="listitem">
+          <h3>El MEG</h3>
+          <p>Major Exploratory Group. La organización más grande de Wanderers documentada. Mantiene archivos de niveles, protocolos de supervivencia y comunica información entre exploradores. Su estructura interna y sus motivos últimos son objeto de debate.</p>
+        </div>
+        <div class="concept-item" role="listitem">
+          <h3>Los Objetos</h3>
+          <p>Objetos que pueden encontrarse en los Backrooms, desde el indispensable Almond Water hasta artefactos de naturaleza y efectos completamente desconocidos. Algunos son esenciales para la supervivencia; otros son activamente peligrosos.</p>
+        </div>
+        <div class="concept-item" role="listitem">
+          <h3>Espacio Liminal</h3>
+          <p>La estética central del universo: espacios de tránsito vacíos de su función original. Pasillos de hotel desiertos, piscinas sin agua, salas de espera de aeropuertos a las 3am. El horror aquí no es lo que hay; es lo que falta.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="home-divider"></div>
+
+    <!-- PUNTOS DE ENTRADA -->
+    <section class="section-container wide reveal" aria-labelledby="entry-heading">
+      <div class="section-label">Registro 003 — Por dónde empezar</div>
+      <h2 class="section-title" id="entry-heading">ELIGE<br>TU ENTRADA</h2>
+      <div class="entry-cards">
+        <div class="entry-card" data-entry-card="levels" role="button" tabindex="0" aria-label="Explorar niveles">
+          <div class="card-tag">Exploración</div>
+          <h3>Los Niveles</h3>
+          <p>Comienza por el Level 0. El punto de entrada más común. Moqueta amarilla, luz fluorescente, silencio.</p>
+          <div class="card-arrow">EXPLORAR →</div>
+        </div>
+        <div class="entry-card" data-entry-card="entities" role="button" tabindex="0" aria-label="Ver entidades">
+          <div class="card-tag">Bestiario</div>
+          <h3>Las Entidades</h3>
+          <p>Conoce lo que te puede encontrar antes de que lo encuentres a ti. Clasificación, comportamiento, evasión.</p>
+          <div class="card-arrow">INVESTIGAR →</div>
+        </div>
+        <div class="entry-card" data-entry-card="objects" role="button" tabindex="0" aria-label="Ver objetos">
+          <div class="card-tag">Inventario</div>
+          <h3>Los Objetos</h3>
+          <p>Desde el Almond Water hasta artefactos sin clasificar. Lo que puedes encontrar y lo que deberías evitar.</p>
+          <div class="card-arrow">CONSULTAR →</div>
+        </div>
+        <div class="entry-card" data-entry-card="theories" role="button" tabindex="0" aria-label="Leer teorías">
+          <div class="card-tag">Especulación</div>
+          <h3>Las Teorías</h3>
+          <p>¿Qué son los Backrooms? ¿Por qué existen? Los exploradores que han intentado responder estas preguntas.</p>
+          <div class="card-arrow">LEER →</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEVEL 0 FEATURED -->
+    <section class="section-container reveal" aria-labelledby="level0-heading">
+      <div class="section-label">Nivel destacado</div>
+      <h2 class="section-title" id="level0-heading">LEVEL 0<br>THE LOBBY</h2>
+      <div class="editorial-text">
+        <p>Es el primero. El más conocido. El que más exploradores han visto y del que menos han salido con la mente intacta. Oficinas comerciales de extensión imposible. Moqueta amarillo mostaza. Papel pintado deteriorado. Luces fluorescentes que nunca se apagan del todo pero que siempre parecen a punto de hacerlo.</p>
+        <p>El Level 0 es clasificado como Clase 0 en la escala de supervivencia del MEG: teóricamente seguro, sin entidades agresivas documentadas de forma habitual. Pero esa seguridad relativa tiene un precio: el espacio es teóricamente infinito. Sin mapa. Sin puntos de referencia. Solo pasillo tras pasillo de arquitectura de oficina de los años 90, húmeda y vacía.</p>
+      </div>
+      <div style="margin-top: 2rem;">
+        <button class="btn-outline" id="go-level-0">VER REGISTRO COMPLETO →</button>
+      </div>
+    </section>
+
+    <!-- END BLOCK HOME -->
+    <div class="end-block reveal">
+      <p>EXPLORACIÓN EN CURSO — LOS REGISTROS SE ACTUALIZAN PERIÓDICAMENTE</p>
+      <div class="section-nav-buttons">
+        <button class="btn-outline" data-nav="levels">TODOS LOS NIVELES</button>
+        <button class="btn-outline" data-nav="glossary">GLOSARIO</button>
+      </div>
+    </div>
+
+    <footer>
+      <span class="footer-text">THE BACKROOMS BLOG — DOCUMENTACIÓN NO OFICIAL — UNIVERSO FICTICIO</span>
+      <span class="footer-cookies">Este sitio usa cookies de sesión para recordar tu visita.</span>
+    </footer>
+  </div>
+
+  <!-- ===================== LEVELS PAGE ===================== -->
+  <div id="levels" class="page" role="main">
+    <div class="levels-header">
+      <div class="section-label">Archivo de niveles — MEG</div>
+      <h1 class="section-title">NIVELES<br>DOCUMENTADOS</h1>
+      <p style="color:var(--muted); font-family:var(--font-mono); font-size:13px; max-width:500px; margin-bottom:0.5rem;">
+        Registros de campo de niveles explorados y parcialmente documentados por el MEG y exploradores independientes.
+      </p>
+      <div class="search-filter-bar">
+        <input
+          type="search"
+          class="search-input"
+          id="levels-search"
+          placeholder="Buscar por nombre o número..."
+          aria-label="Buscar niveles"
+        >
+        <select class="filter-select" id="levels-filter" aria-label="Filtrar por clase de supervivencia">
+          <option value="">Todas las clases</option>
+          <option value="0">Clase 0 — Safe</option>
+          <option value="1">Clase 1 — Encounter</option>
+          <option value="2">Clase 2 — Moderate Danger</option>
+          <option value="3">Clase 3 — Dangerous</option>
+          <option value="4">Clase 4 — Extreme Danger</option>
+          <option value="5">Clase 5 — Catastrophic</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="levels-grid" id="levels-grid" role="list" aria-label="Lista de niveles"></div>
+
+    <footer style="margin-top:4rem;">
+      <span class="footer-text">THE BACKROOMS BLOG — DOCUMENTACIÓN NO OFICIAL</span>
+      <span class="footer-cookies">Este sitio usa cookies de sesión para recordar tu visita.</span>
+    </footer>
+  </div>
+
+  <!-- ===================== ENTITIES PAGE ===================== -->
+  <div id="entities" class="page" role="main">
+    <div class="levels-header">
+      <div class="section-label">Registro de entidades — MEG / División de Investigación</div>
+      <h1 class="section-title">ENTIDADES<br>DOCUMENTADAS</h1>
+      <p style="color:var(--muted); font-family:var(--font-mono); font-size:13px; max-width:500px;">
+        Seres documentados en los Backrooms. Clasificación, comportamiento y métodos de evasión conocidos.
+        <span style="color:var(--danger)"> La información puede estar incompleta.</span>
+      </p>
+    </div>
+
+    <div class="entities-grid" id="entities-grid" role="list" aria-label="Lista de entidades"></div>
+
+    <footer style="margin-top:4rem; padding: 2rem clamp(1rem, 4vw, 3rem);">
+      <span class="footer-text">THE BACKROOMS BLOG — DOCUMENTACIÓN NO OFICIAL</span>
+      <span class="footer-cookies">Este sitio usa cookies de sesión para recordar tu visita.</span>
+    </footer>
+  </div>
+
+  <!-- ===================== OBJECTS PAGE ===================== -->
+  <div id="objects" class="page" role="main">
+    <div class="levels-header">
+      <div class="section-label">Inventario de campo — MEG</div>
+      <h1 class="section-title">OBJETOS<br>CATALOGADOS</h1>
+      <p style="color:var(--muted); font-family:var(--font-mono); font-size:13px; max-width:500px;">
+        Objetos encontrados en los Backrooms y sus propiedades documentadas. Rareza estimada según registros de campo.
+      </p>
+    </div>
+
+    <div class="objects-list" id="objects-list" role="list" aria-label="Lista de objetos"></div>
+
+    <footer style="padding: 2rem clamp(1rem, 4vw, 3rem);">
+      <span class="footer-text">THE BACKROOMS BLOG — DOCUMENTACIÓN NO OFICIAL</span>
+      <span class="footer-cookies">Este sitio usa cookies de sesión para recordar tu visita.</span>
+    </footer>
+  </div>
+
+  <!-- ===================== THEORIES PAGE ===================== -->
+  <div id="theories" class="page" role="main">
+    <div class="levels-header">
+      <div class="section-label">Archivo especulativo — Sin clasificar</div>
+      <h1 class="section-title">TEORÍAS<br>Y ESPECULACIONES</h1>
+      <p style="color:var(--muted); font-family:var(--font-mono); font-size:13px; max-width:500px;">
+        Documentos de origen variado sobre la naturaleza, el origen y las reglas del universo Backrooms.
+        El MEG no respalda ni contradice el contenido de esta sección.
+      </p>
+    </div>
+
+    <div class="theories-list" id="theories-list" role="list" aria-label="Lista de teorías"></div>
+
+    <footer style="padding: 2rem clamp(1rem, 4vw, 3rem); border-top: 1px solid rgba(201,168,76,0.1);">
+      <span class="footer-text">THE BACKROOMS BLOG — DOCUMENTACIÓN NO OFICIAL</span>
+      <span class="footer-cookies">Este sitio usa cookies de sesión para recordar tu visita.</span>
+    </footer>
+  </div>
+
+  <!-- ===================== GLOSSARY PAGE ===================== -->
+  <div id="glossary" class="page" role="main">
+    <div class="levels-header">
+      <div class="section-label">Referencia rápida — Terminología</div>
+      <h1 class="section-title">GLOSARIO<br>DEL UNIVERSO</h1>
+      <p style="color:var(--muted); font-family:var(--font-mono); font-size:13px; max-width:500px;">
+        Términos fundamentales del universo Backrooms. Referencia rápida accesible desde cualquier sección del blog.
+      </p>
+    </div>
+
+    <div class="glossary-list" id="glossary-list" role="list" aria-label="Glosario"></div>
+
+    <footer style="padding: 2rem clamp(1rem, 4vw, 3rem);">
+      <span class="footer-text">THE BACKROOMS BLOG — DOCUMENTACIÓN NO OFICIAL</span>
+      <span class="footer-cookies">Este sitio usa cookies de sesión para recordar tu visita.</span>
+    </footer>
+  </div>
+
+  <!-- ===================== DETAIL PAGE (shared) ===================== -->
+  <div id="level-detail" class="page" role="main" aria-label="Detalle">
+    <!-- Rendered by JS -->
+  </div>
+
+</div><!-- /#app -->
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
